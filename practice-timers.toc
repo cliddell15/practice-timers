@@ -1,0 +1,18 @@
+## Interface: 120001
+## Title: Practice Timers
+## Notes: Replay boss ability timelines on a target dummy via BigWigs bars
+## Author: Clidd
+## Version: 0.1.0
+## OptionalDeps: BigWigs
+
+Main.lua
+Output.lua
+Scheduler.lua
+UI.lua
+Data/SpellMeta.lua
+Data/Averzian.lua
+Data/Vorasius.lua
+Data/Vanguard.lua
+Data/VaelgorAndEzzorak.lua
+Data/Salhadaar.lua
+Data/Chimaerus.lua
